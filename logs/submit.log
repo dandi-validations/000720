@@ -1,0 +1,828 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T02:49:41+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T02:49:41+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000720 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000720 --output ./derivatives bash './code/run.sh' '.' '000720' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000720/draft/dandiset.yaml?versionId=MZpUxvLPKnXVLSjrfg1efEuWsq190zqL'"...
+2026-12-13T02:49:41+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000720 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_1.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_0.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_10.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_101.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_100.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_102.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_103.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_105.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_104.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_106.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_107.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_108.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_110.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_11.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_109.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_112.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_111.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_114.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_115.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_113.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_117.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_116.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_118.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_119.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_12.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_120.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_121.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_122.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_123.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_124.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_125.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_126.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_127.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_128.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_129.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_131.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_132.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_133.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_135.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_134.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_13.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_130.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_139.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_14.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_140.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_141.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_136.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_137.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_138.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_142.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_143.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_144.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_148.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_146.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_147.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_145.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_149.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_150.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_15.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_152.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_153.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_151.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_154.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_156.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_157.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_158.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_155.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_159.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_16.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_160.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_162.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_161.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_163.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_164.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_165.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_166.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_167.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_168.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_169.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_17.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_170.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_171.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_172.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_174.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_173.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_175.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_176.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_177.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_179.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_178.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_18.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_181.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_180.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_183.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_182.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_184.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_185.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_186.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_188.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_187.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_189.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_19.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_190.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_191.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_192.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_193.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_194.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_195.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_196.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_197.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_198.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_199.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_201.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_227.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_230.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_236.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_242.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_245.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_246.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_248.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_255.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_257.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_26.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_267.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_269.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_272.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_274.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_275.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_278.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_281.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_284.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_285.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_290.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_292.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_305.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_306.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_31.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_312.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_317.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_318.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_320.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_325.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_328.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_329.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_333.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_337.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_336.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_338.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_34.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_346.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_35.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_353.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_355.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_357.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_359.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_38.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_45.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_46.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_51.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_54.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_58.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_60.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_62.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_63.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_66.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_7.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_74.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_77.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_80.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_81.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_85.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_88.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_82.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_91.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_94.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_99.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_2.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_202.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_204.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_207.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_208.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_21.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_213.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_217.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_218.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_219.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_221.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_224.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_225.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_226.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_229.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_23.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_231.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_232.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_235.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_240.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_244.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_249.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_251.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_254.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_258.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_259.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_262.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_263.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_265.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_27.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_270.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_279.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_277.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_288.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_287.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_291.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_296.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_30.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_299.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_302.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_307.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_310.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_313.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_200.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_203.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_205.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_206.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_209.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_212.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_215.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_22.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_220.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_228.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_233.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_234.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_237.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_238.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_239.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_241.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_247.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_261.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_264.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_268.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_271.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_276.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_28.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_282.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_289.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_29.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_294.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_295.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_297.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_3.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_300.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_303.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_304.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_308.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_311.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_319.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_339.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_39.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_41.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_42.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_49.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_5.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_50.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_6.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_64.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_67.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_68.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_70.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_73.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_72.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_75.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_78.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_8.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_86.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_89.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_92.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_93.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_98.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_20.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_210.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_211.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_214.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_216.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_222.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_223.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_24.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_243.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_25.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_250.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_252.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_253.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_256.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_260.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_266.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_273.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_280.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_283.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_286.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_293.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_298.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_301.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_309.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_314.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_315.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_316.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_32.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_321.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_323.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_322.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_324.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_326.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_327.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_330.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_331.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_332.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_33.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_334.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_335.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_340.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_341.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_342.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_345.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_344.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_343.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_347.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_348.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_349.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_351.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_350.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_352.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_356.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_354.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_37.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_358.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_36.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_4.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_40.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_43.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_44.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_47.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_48.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_52.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_53.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_55.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_57.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_56.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_59.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_61.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_65.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_69.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_71.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_76.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_79.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_83.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_84.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_87.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_9.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_90.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_95.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_97.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/VideoStimulusSet/exp_faceemovids_96.mp4 (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/sub-pico/sub-pico_ses-exp-faceemovids_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000720/sub-pico/sub-pico_ses-exp-HVM-var6-2023_ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 362)
+Registered 362 of 362 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000720 (--missing-file-content=stream, -J 8) ===
+2026-12-13 02:49:50,830 [    INFO] Validating 362 files
+2026-12-13 02:49:51,385 [    INFO] [1/362] VideoStimulusSet/exp_faceemovids_201.mp4: OK
+2026-12-13 02:49:51,499 [    INFO] [2/362] VideoStimulusSet/exp_faceemovids_234.mp4: OK
+2026-12-13 02:49:51,631 [    INFO] [3/362] VideoStimulusSet/exp_faceemovids_13.mp4: OK
+2026-12-13 02:49:51,745 [    INFO] [4/362] VideoStimulusSet/exp_faceemovids_70.mp4: OK
+2026-12-13 02:49:51,847 [    INFO] [5/362] VideoStimulusSet/exp_faceemovids_308.mp4: OK
+2026-12-13 02:49:51,973 [    INFO] [6/362] VideoStimulusSet/exp_faceemovids_12.mp4: OK
+2026-12-13 02:49:52,147 [    INFO] [7/362] VideoStimulusSet/exp_faceemovids_202.mp4: OK
+2026-12-13 02:49:55,586 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:49:55,637 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:49:55,829 [    INFO] [8/362] sub-pico/sub-pico_ses-exp-HVM-var6-2023_ecephys.nwb: 2 issues
+2026-12-13 02:49:55,829 [    INFO] [9/362] sub-pico/sub-pico_ses-exp-faceemovids_ecephys+image.nwb: 2 issues
+2026-12-13 02:49:55,913 [    INFO] [10/362] VideoStimulusSet/exp_faceemovids_294.mp4: OK
+2026-12-13 02:49:56,004 [    INFO] [11/362] VideoStimulusSet/exp_faceemovids_108.mp4: OK
+2026-12-13 02:49:56,093 [    INFO] [12/362] VideoStimulusSet/exp_faceemovids_293.mp4: OK
+2026-12-13 02:49:56,171 [    INFO] [13/362] VideoStimulusSet/exp_faceemovids_23.mp4: OK
+2026-12-13 02:49:56,253 [    INFO] [14/362] VideoStimulusSet/exp_faceemovids_289.mp4: OK
+2026-12-13 02:49:56,335 [    INFO] [15/362] VideoStimulusSet/exp_faceemovids_227.mp4: OK
+2026-12-13 02:49:56,412 [    INFO] [16/362] VideoStimulusSet/exp_faceemovids_312.mp4: OK
+2026-12-13 02:49:56,495 [    INFO] [17/362] VideoStimulusSet/exp_faceemovids_28.mp4: OK
+2026-12-13 02:49:56,573 [    INFO] [18/362] VideoStimulusSet/exp_faceemovids_18.mp4: OK
+2026-12-13 02:49:56,654 [    INFO] [19/362] VideoStimulusSet/exp_faceemovids_16.mp4: OK
+2026-12-13 02:49:56,739 [    INFO] [20/362] VideoStimulusSet/exp_faceemovids_150.mp4: OK
+2026-12-13 02:49:56,816 [    INFO] [21/362] VideoStimulusSet/exp_faceemovids_122.mp4: OK
+2026-12-13 02:49:56,895 [    INFO] [22/362] VideoStimulusSet/exp_faceemovids_274.mp4: OK
+2026-12-13 02:49:56,976 [    INFO] [23/362] VideoStimulusSet/exp_faceemovids_140.mp4: OK
+2026-12-13 02:49:57,060 [    INFO] [24/362] VideoStimulusSet/exp_faceemovids_47.mp4: OK
+2026-12-13 02:49:57,136 [    INFO] [25/362] VideoStimulusSet/exp_faceemovids_33.mp4: OK
+2026-12-13 02:49:57,214 [    INFO] [26/362] VideoStimulusSet/exp_faceemovids_35.mp4: OK
+2026-12-13 02:49:57,297 [    INFO] [27/362] VideoStimulusSet/exp_faceemovids_25.mp4: OK
+2026-12-13 02:49:57,375 [    INFO] [28/362] VideoStimulusSet/exp_faceemovids_272.mp4: OK
+2026-12-13 02:49:57,455 [    INFO] [29/362] VideoStimulusSet/exp_faceemovids_224.mp4: OK
+2026-12-13 02:49:57,533 [    INFO] [30/362] VideoStimulusSet/exp_faceemovids_353.mp4: OK
+2026-12-13 02:49:57,617 [    INFO] [31/362] VideoStimulusSet/exp_faceemovids_100.mp4: OK
+2026-12-13 02:49:57,694 [    INFO] [32/362] VideoStimulusSet/exp_faceemovids_278.mp4: OK
+2026-12-13 02:49:57,776 [    INFO] [33/362] VideoStimulusSet/exp_faceemovids_295.mp4: OK
+2026-12-13 02:49:57,859 [    INFO] [34/362] VideoStimulusSet/exp_faceemovids_356.mp4: OK
+2026-12-13 02:49:57,939 [    INFO] [35/362] VideoStimulusSet/exp_faceemovids_336.mp4: OK
+2026-12-13 02:49:58,018 [    INFO] [36/362] VideoStimulusSet/exp_faceemovids_160.mp4: OK
+2026-12-13 02:49:58,104 [    INFO] [37/362] VideoStimulusSet/exp_faceemovids_235.mp4: OK
+2026-12-13 02:49:58,183 [    INFO] [38/362] VideoStimulusSet/exp_faceemovids_164.mp4: OK
+2026-12-13 02:49:58,259 [    INFO] [39/362] VideoStimulusSet/exp_faceemovids_245.mp4: OK
+2026-12-13 02:49:58,336 [    INFO] [40/362] VideoStimulusSet/exp_faceemovids_112.mp4: OK
+2026-12-13 02:49:58,422 [    INFO] [41/362] VideoStimulusSet/exp_faceemovids_80.mp4: OK
+2026-12-13 02:49:58,502 [    INFO] [42/362] VideoStimulusSet/exp_faceemovids_338.mp4: OK
+2026-12-13 02:49:58,580 [    INFO] [43/362] VideoStimulusSet/exp_faceemovids_138.mp4: OK
+2026-12-13 02:49:58,661 [    INFO] [44/362] VideoStimulusSet/exp_faceemovids_188.mp4: OK
+2026-12-13 02:49:58,744 [    INFO] [45/362] VideoStimulusSet/exp_faceemovids_84.mp4: OK
+2026-12-13 02:49:58,821 [    INFO] [46/362] VideoStimulusSet/exp_faceemovids_31.mp4: OK
+2026-12-13 02:49:58,901 [    INFO] [47/362] VideoStimulusSet/exp_faceemovids_181.mp4: OK
+2026-12-13 02:49:58,981 [    INFO] [48/362] VideoStimulusSet/exp_faceemovids_329.mp4: OK
+2026-12-13 02:49:59,058 [    INFO] [49/362] VideoStimulusSet/exp_faceemovids_73.mp4: OK
+2026-12-13 02:49:59,138 [    INFO] [50/362] VideoStimulusSet/exp_faceemovids_333.mp4: OK
+2026-12-13 02:49:59,217 [    INFO] [51/362] VideoStimulusSet/exp_faceemovids_341.mp4: OK
+2026-12-13 02:49:59,292 [    INFO] [52/362] VideoStimulusSet/exp_faceemovids_90.mp4: OK
+2026-12-13 02:49:59,368 [    INFO] [53/362] VideoStimulusSet/exp_faceemovids_89.mp4: OK
+2026-12-13 02:49:59,445 [    INFO] [54/362] VideoStimulusSet/exp_faceemovids_231.mp4: OK
+2026-12-13 02:49:59,527 [    INFO] [55/362] VideoStimulusSet/exp_faceemovids_104.mp4: OK
+2026-12-13 02:49:59,619 [    INFO] [56/362] VideoStimulusSet/exp_faceemovids_200.mp4: OK
+2026-12-13 02:49:59,696 [    INFO] [57/362] VideoStimulusSet/exp_faceemovids_287.mp4: OK
+2026-12-13 02:49:59,774 [    INFO] [58/362] VideoStimulusSet/exp_faceemovids_26.mp4: OK
+2026-12-13 02:49:59,852 [    INFO] [59/362] VideoStimulusSet/exp_faceemovids_194.mp4: OK
+2026-12-13 02:49:59,933 [    INFO] [60/362] VideoStimulusSet/exp_faceemovids_95.mp4: OK
+2026-12-13 02:50:00,010 [    INFO] [61/362] VideoStimulusSet/exp_faceemovids_141.mp4: OK
+2026-12-13 02:50:00,095 [    INFO] [62/362] VideoStimulusSet/exp_faceemovids_124.mp4: OK
+2026-12-13 02:50:00,177 [    INFO] [63/362] VideoStimulusSet/exp_faceemovids_196.mp4: OK
+2026-12-13 02:50:00,265 [    INFO] [64/362] VideoStimulusSet/exp_faceemovids_275.mp4: OK
+2026-12-13 02:50:00,351 [    INFO] [65/362] VideoStimulusSet/exp_faceemovids_171.mp4: OK
+2026-12-13 02:50:00,439 [    INFO] [66/362] VideoStimulusSet/exp_faceemovids_133.mp4: OK
+2026-12-13 02:50:00,520 [    INFO] [67/362] VideoStimulusSet/exp_faceemovids_45.mp4: OK
+2026-12-13 02:50:00,605 [    INFO] [68/362] VideoStimulusSet/exp_faceemovids_204.mp4: OK
+2026-12-13 02:50:00,687 [    INFO] [69/362] VideoStimulusSet/exp_faceemovids_148.mp4: OK
+2026-12-13 02:50:00,770 [    INFO] [70/362] VideoStimulusSet/exp_faceemovids_209.mp4: OK
+2026-12-13 02:50:00,855 [    INFO] [71/362] VideoStimulusSet/exp_faceemovids_20.mp4: OK
+2026-12-13 02:50:00,935 [    INFO] [72/362] VideoStimulusSet/exp_faceemovids_347.mp4: OK
+2026-12-13 02:50:01,014 [    INFO] [73/362] VideoStimulusSet/exp_faceemovids_357.mp4: OK
+2026-12-13 02:50:01,095 [    INFO] [74/362] VideoStimulusSet/exp_faceemovids_49.mp4: OK
+2026-12-13 02:50:01,184 [    INFO] [75/362] VideoStimulusSet/exp_faceemovids_149.mp4: OK
+2026-12-13 02:50:01,268 [    INFO] [76/362] VideoStimulusSet/exp_faceemovids_268.mp4: OK
+2026-12-13 02:50:01,349 [    INFO] [77/362] VideoStimulusSet/exp_faceemovids_193.mp4: OK
+2026-12-13 02:50:01,434 [    INFO] [78/362] VideoStimulusSet/exp_faceemovids_34.mp4: OK
+2026-12-13 02:50:01,515 [    INFO] [79/362] VideoStimulusSet/exp_faceemovids_128.mp4: OK
+2026-12-13 02:50:01,592 [    INFO] [80/362] VideoStimulusSet/exp_faceemovids_39.mp4: OK
+2026-12-13 02:50:01,672 [    INFO] [81/362] VideoStimulusSet/exp_faceemovids_342.mp4: OK
+2026-12-13 02:50:01,759 [    INFO] [82/362] VideoStimulusSet/exp_faceemovids_292.mp4: OK
+2026-12-13 02:50:01,839 [    INFO] [83/362] VideoStimulusSet/exp_faceemovids_222.mp4: OK
+2026-12-13 02:50:01,922 [    INFO] [84/362] VideoStimulusSet/exp_faceemovids_230.mp4: OK
+2026-12-13 02:50:01,998 [    INFO] [85/362] VideoStimulusSet/exp_faceemovids_145.mp4: OK
+2026-12-13 02:50:02,080 [    INFO] [86/362] VideoStimulusSet/exp_faceemovids_72.mp4: OK
+2026-12-13 02:50:02,159 [    INFO] [87/362] VideoStimulusSet/exp_faceemovids_11.mp4: OK
+2026-12-13 02:50:02,238 [    INFO] [88/362] VideoStimulusSet/exp_faceemovids_216.mp4: OK
+2026-12-13 02:50:02,318 [    INFO] [89/362] VideoStimulusSet/exp_faceemovids_229.mp4: OK
+2026-12-13 02:50:02,401 [    INFO] [90/362] VideoStimulusSet/exp_faceemovids_53.mp4: OK
+2026-12-13 02:50:02,487 [    INFO] [91/362] VideoStimulusSet/exp_faceemovids_208.mp4: OK
+2026-12-13 02:50:02,570 [    INFO] [92/362] VideoStimulusSet/exp_faceemovids_211.mp4: OK
+2026-12-13 02:50:02,658 [    INFO] [93/362] VideoStimulusSet/exp_faceemovids_257.mp4: OK
+2026-12-13 02:50:02,744 [    INFO] [94/362] VideoStimulusSet/exp_faceemovids_175.mp4: OK
+2026-12-13 02:50:02,823 [    INFO] [95/362] VideoStimulusSet/exp_faceemovids_249.mp4: OK
+2026-12-13 02:50:02,904 [    INFO] [96/362] VideoStimulusSet/exp_faceemovids_271.mp4: OK
+2026-12-13 02:50:02,979 [    INFO] [97/362] VideoStimulusSet/exp_faceemovids_206.mp4: OK
+2026-12-13 02:50:03,063 [    INFO] [98/362] VideoStimulusSet/exp_faceemovids_237.mp4: OK
+2026-12-13 02:50:03,142 [    INFO] [99/362] VideoStimulusSet/exp_faceemovids_277.mp4: OK
+2026-12-13 02:50:03,226 [    INFO] [100/362] VideoStimulusSet/exp_faceemovids_3.mp4: OK
+2026-12-13 02:50:03,308 [    INFO] [101/362] VideoStimulusSet/exp_faceemovids_109.mp4: OK
+2026-12-13 02:50:03,390 [    INFO] [102/362] VideoStimulusSet/exp_faceemovids_42.mp4: OK
+2026-12-13 02:50:03,470 [    INFO] [103/362] VideoStimulusSet/exp_faceemovids_254.mp4: OK
+2026-12-13 02:50:03,553 [    INFO] [104/362] VideoStimulusSet/exp_faceemovids_284.mp4: OK
+2026-12-13 02:50:03,631 [    INFO] [105/362] VideoStimulusSet/exp_faceemovids_69.mp4: OK
+2026-12-13 02:50:03,712 [    INFO] [106/362] VideoStimulusSet/exp_faceemovids_131.mp4: OK
+2026-12-13 02:50:03,793 [    INFO] [107/362] VideoStimulusSet/exp_faceemovids_177.mp4: OK
+2026-12-13 02:50:03,874 [    INFO] [108/362] VideoStimulusSet/exp_faceemovids_314.mp4: OK
+2026-12-13 02:50:03,953 [    INFO] [109/362] VideoStimulusSet/exp_faceemovids_359.mp4: OK
+2026-12-13 02:50:04,034 [    INFO] [110/362] VideoStimulusSet/exp_faceemovids_62.mp4: OK
+2026-12-13 02:50:04,114 [    INFO] [111/362] VideoStimulusSet/exp_faceemovids_44.mp4: OK
+2026-12-13 02:50:04,193 [    INFO] [112/362] VideoStimulusSet/exp_faceemovids_315.mp4: OK
+2026-12-13 02:50:04,270 [    INFO] [113/362] VideoStimulusSet/exp_faceemovids_244.mp4: OK
+2026-12-13 02:50:04,348 [    INFO] [114/362] VideoStimulusSet/exp_faceemovids_241.mp4: OK
+2026-12-13 02:50:04,424 [    INFO] [115/362] VideoStimulusSet/exp_faceemovids_232.mp4: OK
+2026-12-13 02:50:04,507 [    INFO] [116/362] VideoStimulusSet/exp_faceemovids_24.mp4: OK
+2026-12-13 02:50:04,589 [    INFO] [117/362] VideoStimulusSet/exp_faceemovids_228.mp4: OK
+2026-12-13 02:50:04,666 [    INFO] [118/362] VideoStimulusSet/exp_faceemovids_56.mp4: OK
+2026-12-13 02:50:04,751 [    INFO] [119/362] VideoStimulusSet/exp_faceemovids_310.mp4: OK
+2026-12-13 02:50:04,832 [    INFO] [120/362] VideoStimulusSet/exp_faceemovids_345.mp4: OK
+2026-12-13 02:50:04,912 [    INFO] [121/362] VideoStimulusSet/exp_faceemovids_311.mp4: OK
+2026-12-13 02:50:04,994 [    INFO] [122/362] VideoStimulusSet/exp_faceemovids_105.mp4: OK
+2026-12-13 02:50:05,075 [    INFO] [123/362] VideoStimulusSet/exp_faceemovids_63.mp4: OK
+2026-12-13 02:50:05,150 [    INFO] [124/362] VideoStimulusSet/exp_faceemovids_301.mp4: OK
+2026-12-13 02:50:05,233 [    INFO] [125/362] VideoStimulusSet/exp_faceemovids_43.mp4: OK
+2026-12-13 02:50:05,310 [    INFO] [126/362] VideoStimulusSet/exp_faceemovids_186.mp4: OK
+2026-12-13 02:50:05,391 [    INFO] [127/362] VideoStimulusSet/exp_faceemovids_137.mp4: OK
+2026-12-13 02:50:05,469 [    INFO] [128/362] VideoStimulusSet/exp_faceemovids_246.mp4: OK
+2026-12-13 02:50:05,544 [    INFO] [129/362] VideoStimulusSet/exp_faceemovids_187.mp4: OK
+2026-12-13 02:50:05,627 [    INFO] [130/362] VideoStimulusSet/exp_faceemovids_10.mp4: OK
+2026-12-13 02:50:05,711 [    INFO] [131/362] VideoStimulusSet/exp_faceemovids_85.mp4: OK
+2026-12-13 02:50:05,788 [    INFO] [132/362] VideoStimulusSet/exp_faceemovids_74.mp4: OK
+2026-12-13 02:50:05,868 [    INFO] [133/362] VideoStimulusSet/exp_faceemovids_260.mp4: OK
+2026-12-13 02:50:05,945 [    INFO] [134/362] VideoStimulusSet/exp_faceemovids_323.mp4: OK
+2026-12-13 02:50:06,025 [    INFO] [135/362] VideoStimulusSet/exp_faceemovids_8.mp4: OK
+2026-12-13 02:50:06,103 [    INFO] [136/362] VideoStimulusSet/exp_faceemovids_169.mp4: OK
+2026-12-13 02:50:06,186 [    INFO] [137/362] VideoStimulusSet/exp_faceemovids_76.mp4: OK
+2026-12-13 02:50:06,272 [    INFO] [138/362] VideoStimulusSet/exp_faceemovids_135.mp4: OK
+2026-12-13 02:50:06,354 [    INFO] [139/362] VideoStimulusSet/exp_faceemovids_261.mp4: OK
+2026-12-13 02:50:06,435 [    INFO] [140/362] VideoStimulusSet/exp_faceemovids_296.mp4: OK
+2026-12-13 02:50:06,519 [    INFO] [141/362] VideoStimulusSet/exp_faceemovids_79.mp4: OK
+2026-12-13 02:50:06,601 [    INFO] [142/362] VideoStimulusSet/exp_faceemovids_64.mp4: OK
+2026-12-13 02:50:06,675 [    INFO] [143/362] VideoStimulusSet/exp_faceemovids_143.mp4: OK
+2026-12-13 02:50:06,755 [    INFO] [144/362] VideoStimulusSet/exp_faceemovids_212.mp4: OK
+2026-12-13 02:50:06,838 [    INFO] [145/362] VideoStimulusSet/exp_faceemovids_291.mp4: OK
+2026-12-13 02:50:06,919 [    INFO] [146/362] VideoStimulusSet/exp_faceemovids_120.mp4: OK
+2026-12-13 02:50:06,995 [    INFO] [147/362] VideoStimulusSet/exp_faceemovids_276.mp4: OK
+2026-12-13 02:50:07,075 [    INFO] [148/362] VideoStimulusSet/exp_faceemovids_178.mp4: OK
+2026-12-13 02:50:07,154 [    INFO] [149/362] VideoStimulusSet/exp_faceemovids_71.mp4: OK
+2026-12-13 02:50:07,234 [    INFO] [150/362] VideoStimulusSet/exp_faceemovids_113.mp4: OK
+2026-12-13 02:50:07,311 [    INFO] [151/362] VideoStimulusSet/exp_faceemovids_282.mp4: OK
+2026-12-13 02:50:07,389 [    INFO] [152/362] VideoStimulusSet/exp_faceemovids_184.mp4: OK
+2026-12-13 02:50:07,475 [    INFO] [153/362] VideoStimulusSet/exp_faceemovids_247.mp4: OK
+2026-12-13 02:50:07,557 [    INFO] [154/362] VideoStimulusSet/exp_faceemovids_322.mp4: OK
+2026-12-13 02:50:07,635 [    INFO] [155/362] VideoStimulusSet/exp_faceemovids_91.mp4: OK
+2026-12-13 02:50:07,716 [    INFO] [156/362] VideoStimulusSet/exp_faceemovids_251.mp4: OK
+2026-12-13 02:50:07,797 [    INFO] [157/362] VideoStimulusSet/exp_faceemovids_182.mp4: OK
+2026-12-13 02:50:07,875 [    INFO] [158/362] VideoStimulusSet/exp_faceemovids_174.mp4: OK
+2026-12-13 02:50:07,954 [    INFO] [159/362] VideoStimulusSet/exp_faceemovids_185.mp4: OK
+2026-12-13 02:50:08,029 [    INFO] [160/362] VideoStimulusSet/exp_faceemovids_77.mp4: OK
+2026-12-13 02:50:08,107 [    INFO] [161/362] VideoStimulusSet/exp_faceemovids_354.mp4: OK
+2026-12-13 02:50:08,184 [    INFO] [162/362] VideoStimulusSet/exp_faceemovids_346.mp4: OK
+2026-12-13 02:50:08,264 [    INFO] [163/362] VideoStimulusSet/exp_faceemovids_136.mp4: OK
+2026-12-13 02:50:08,342 [    INFO] [164/362] VideoStimulusSet/exp_faceemovids_215.mp4: OK
+2026-12-13 02:50:08,419 [    INFO] [165/362] VideoStimulusSet/exp_faceemovids_220.mp4: OK
+2026-12-13 02:50:08,498 [    INFO] [166/362] VideoStimulusSet/exp_faceemovids_60.mp4: OK
+2026-12-13 02:50:08,574 [    INFO] [167/362] VideoStimulusSet/exp_faceemovids_352.mp4: OK
+2026-12-13 02:50:08,650 [    INFO] [168/362] VideoStimulusSet/exp_faceemovids_156.mp4: OK
+2026-12-13 02:50:08,726 [    INFO] [169/362] VideoStimulusSet/exp_faceemovids_32.mp4: OK
+2026-12-13 02:50:08,803 [    INFO] [170/362] VideoStimulusSet/exp_faceemovids_17.mp4: OK
+2026-12-13 02:50:08,885 [    INFO] [171/362] VideoStimulusSet/exp_faceemovids_115.mp4: OK
+2026-12-13 02:50:08,960 [    INFO] [172/362] VideoStimulusSet/exp_faceemovids_270.mp4: OK
+2026-12-13 02:50:09,033 [    INFO] [173/362] VideoStimulusSet/exp_faceemovids_107.mp4: OK
+2026-12-13 02:50:09,111 [    INFO] [174/362] VideoStimulusSet/exp_faceemovids_92.mp4: OK
+2026-12-13 02:50:09,188 [    INFO] [175/362] VideoStimulusSet/exp_faceemovids_132.mp4: OK
+2026-12-13 02:50:09,267 [    INFO] [176/362] VideoStimulusSet/exp_faceemovids_50.mp4: OK
+2026-12-13 02:50:09,344 [    INFO] [177/362] VideoStimulusSet/exp_faceemovids_219.mp4: OK
+2026-12-13 02:50:09,428 [    INFO] [178/362] VideoStimulusSet/exp_faceemovids_151.mp4: OK
+2026-12-13 02:50:09,506 [    INFO] [179/362] VideoStimulusSet/exp_faceemovids_223.mp4: OK
+2026-12-13 02:50:09,580 [    INFO] [180/362] VideoStimulusSet/exp_faceemovids_5.mp4: OK
+2026-12-13 02:50:09,660 [    INFO] [181/362] VideoStimulusSet/exp_faceemovids_161.mp4: OK
+2026-12-13 02:50:09,742 [    INFO] [182/362] VideoStimulusSet/exp_faceemovids_328.mp4: OK
+2026-12-13 02:50:09,827 [    INFO] [183/362] VideoStimulusSet/exp_faceemovids_59.mp4: OK
+2026-12-13 02:50:09,910 [    INFO] [184/362] VideoStimulusSet/exp_faceemovids_81.mp4: OK
+2026-12-13 02:50:09,991 [    INFO] [185/362] VideoStimulusSet/exp_faceemovids_317.mp4: OK
+2026-12-13 02:50:10,073 [    INFO] [186/362] VideoStimulusSet/exp_faceemovids_180.mp4: OK
+2026-12-13 02:50:10,155 [    INFO] [187/362] VideoStimulusSet/exp_faceemovids_198.mp4: OK
+2026-12-13 02:50:10,238 [    INFO] [188/362] VideoStimulusSet/exp_faceemovids_265.mp4: OK
+2026-12-13 02:50:10,321 [    INFO] [189/362] VideoStimulusSet/exp_faceemovids_316.mp4: OK
+2026-12-13 02:50:10,400 [    INFO] [190/362] VideoStimulusSet/exp_faceemovids_129.mp4: OK
+2026-12-13 02:50:10,482 [    INFO] [191/362] VideoStimulusSet/exp_faceemovids_159.mp4: OK
+2026-12-13 02:50:10,563 [    INFO] [192/362] VideoStimulusSet/exp_faceemovids_248.mp4: OK
+2026-12-13 02:50:10,649 [    INFO] [193/362] VideoStimulusSet/exp_faceemovids_127.mp4: OK
+2026-12-13 02:50:10,728 [    INFO] [194/362] VideoStimulusSet/exp_faceemovids_288.mp4: OK
+2026-12-13 02:50:10,807 [    INFO] [195/362] VideoStimulusSet/exp_faceemovids_37.mp4: OK
+2026-12-13 02:50:10,884 [    INFO] [196/362] VideoStimulusSet/exp_faceemovids_217.mp4: OK
+2026-12-13 02:50:10,965 [    INFO] [197/362] VideoStimulusSet/exp_faceemovids_167.mp4: OK
+2026-12-13 02:50:11,044 [    INFO] [198/362] VideoStimulusSet/exp_faceemovids_337.mp4: OK
+2026-12-13 02:50:11,124 [    INFO] [199/362] VideoStimulusSet/exp_faceemovids_40.mp4: OK
+2026-12-13 02:50:11,200 [    INFO] [200/362] VideoStimulusSet/exp_faceemovids_134.mp4: OK
+2026-12-13 02:50:11,283 [    INFO] [201/362] VideoStimulusSet/exp_faceemovids_313.mp4: OK
+2026-12-13 02:50:11,359 [    INFO] [202/362] VideoStimulusSet/exp_faceemovids_350.mp4: OK
+2026-12-13 02:50:11,440 [    INFO] [203/362] VideoStimulusSet/exp_faceemovids_218.mp4: OK
+2026-12-13 02:50:11,516 [    INFO] [204/362] VideoStimulusSet/exp_faceemovids_195.mp4: OK
+2026-12-13 02:50:11,595 [    INFO] [205/362] VideoStimulusSet/exp_faceemovids_239.mp4: OK
+2026-12-13 02:50:11,675 [    INFO] [206/362] VideoStimulusSet/exp_faceemovids_243.mp4: OK
+2026-12-13 02:50:11,752 [    INFO] [207/362] VideoStimulusSet/exp_faceemovids_55.mp4: OK
+2026-12-13 02:50:11,834 [    INFO] [208/362] VideoStimulusSet/exp_faceemovids_6.mp4: OK
+2026-12-13 02:50:11,920 [    INFO] [209/362] VideoStimulusSet/exp_faceemovids_30.mp4: OK
+2026-12-13 02:50:12,000 [    INFO] [210/362] VideoStimulusSet/exp_faceemovids_331.mp4: OK
+2026-12-13 02:50:12,077 [    INFO] [211/362] VideoStimulusSet/exp_faceemovids_110.mp4: OK
+2026-12-13 02:50:12,155 [    INFO] [212/362] VideoStimulusSet/exp_faceemovids_189.mp4: OK
+2026-12-13 02:50:12,235 [    INFO] [213/362] VideoStimulusSet/exp_faceemovids_226.mp4: OK
+2026-12-13 02:50:12,317 [    INFO] [214/362] VideoStimulusSet/exp_faceemovids_46.mp4: OK
+2026-12-13 02:50:12,400 [    INFO] [215/362] VideoStimulusSet/exp_faceemovids_88.mp4: OK
+2026-12-13 02:50:12,479 [    INFO] [216/362] VideoStimulusSet/exp_faceemovids_106.mp4: OK
+2026-12-13 02:50:12,559 [    INFO] [217/362] VideoStimulusSet/exp_faceemovids_163.mp4: OK
+2026-12-13 02:50:12,640 [    INFO] [218/362] VideoStimulusSet/exp_faceemovids_344.mp4: OK
+2026-12-13 02:50:12,717 [    INFO] [219/362] VideoStimulusSet/exp_faceemovids_94.mp4: OK
+2026-12-13 02:50:12,797 [    INFO] [220/362] VideoStimulusSet/exp_faceemovids_93.mp4: OK
+2026-12-13 02:50:12,875 [    INFO] [221/362] VideoStimulusSet/exp_faceemovids_340.mp4: OK
+2026-12-13 02:50:12,956 [    INFO] [222/362] VideoStimulusSet/exp_faceemovids_67.mp4: OK
+2026-12-13 02:50:13,042 [    INFO] [223/362] VideoStimulusSet/exp_faceemovids_83.mp4: OK
+2026-12-13 02:50:13,129 [    INFO] [224/362] VideoStimulusSet/exp_faceemovids_142.mp4: OK
+2026-12-13 02:50:13,208 [    INFO] [225/362] VideoStimulusSet/exp_faceemovids_339.mp4: OK
+2026-12-13 02:50:13,285 [    INFO] [226/362] VideoStimulusSet/exp_faceemovids_2.mp4: OK
+2026-12-13 02:50:13,366 [    INFO] [227/362] VideoStimulusSet/exp_faceemovids_166.mp4: OK
+2026-12-13 02:50:13,447 [    INFO] [228/362] VideoStimulusSet/exp_faceemovids_4.mp4: OK
+2026-12-13 02:50:13,528 [    INFO] [229/362] VideoStimulusSet/exp_faceemovids_299.mp4: OK
+2026-12-13 02:50:13,602 [    INFO] [230/362] VideoStimulusSet/exp_faceemovids_348.mp4: OK
+2026-12-13 02:50:13,680 [    INFO] [231/362] VideoStimulusSet/exp_faceemovids_144.mp4: OK
+2026-12-13 02:50:13,761 [    INFO] [232/362] VideoStimulusSet/exp_faceemovids_117.mp4: OK
+2026-12-13 02:50:13,842 [    INFO] [233/362] VideoStimulusSet/exp_faceemovids_259.mp4: OK
+2026-12-13 02:50:13,926 [    INFO] [234/362] VideoStimulusSet/exp_faceemovids_334.mp4: OK
+2026-12-13 02:50:14,007 [    INFO] [235/362] VideoStimulusSet/exp_faceemovids_38.mp4: OK
+2026-12-13 02:50:14,085 [    INFO] [236/362] VideoStimulusSet/exp_faceemovids_335.mp4: OK
+2026-12-13 02:50:14,162 [    INFO] [237/362] VideoStimulusSet/exp_faceemovids_126.mp4: OK
+2026-12-13 02:50:14,237 [    INFO] [238/362] VideoStimulusSet/exp_faceemovids_320.mp4: OK
+2026-12-13 02:50:14,321 [    INFO] [239/362] VideoStimulusSet/exp_faceemovids_41.mp4: OK
+2026-12-13 02:50:14,398 [    INFO] [240/362] VideoStimulusSet/exp_faceemovids_78.mp4: OK
+2026-12-13 02:50:14,477 [    INFO] [241/362] VideoStimulusSet/exp_faceemovids_252.mp4: OK
+2026-12-13 02:50:14,558 [    INFO] [242/362] VideoStimulusSet/exp_faceemovids_250.mp4: OK
+2026-12-13 02:50:14,637 [    INFO] [243/362] VideoStimulusSet/exp_faceemovids_258.mp4: OK
+2026-12-13 02:50:14,719 [    INFO] [244/362] VideoStimulusSet/exp_faceemovids_214.mp4: OK
+2026-12-13 02:50:14,798 [    INFO] [245/362] VideoStimulusSet/exp_faceemovids_304.mp4: OK
+2026-12-13 02:50:14,874 [    INFO] [246/362] VideoStimulusSet/exp_faceemovids_300.mp4: OK
+2026-12-13 02:50:14,956 [    INFO] [247/362] VideoStimulusSet/exp_faceemovids_61.mp4: OK
+2026-12-13 02:50:15,040 [    INFO] [248/362] VideoStimulusSet/exp_faceemovids_57.mp4: OK
+2026-12-13 02:50:15,119 [    INFO] [249/362] VideoStimulusSet/exp_faceemovids_7.mp4: OK
+2026-12-13 02:50:15,198 [    INFO] [250/362] VideoStimulusSet/exp_faceemovids_54.mp4: OK
+2026-12-13 02:50:15,283 [    INFO] [251/362] VideoStimulusSet/exp_faceemovids_158.mp4: OK
+2026-12-13 02:50:15,360 [    INFO] [252/362] VideoStimulusSet/exp_faceemovids_87.mp4: OK
+2026-12-13 02:50:15,440 [    INFO] [253/362] VideoStimulusSet/exp_faceemovids_279.mp4: OK
+2026-12-13 02:50:15,518 [    INFO] [254/362] VideoStimulusSet/exp_faceemovids_197.mp4: OK
+2026-12-13 02:50:15,602 [    INFO] [255/362] VideoStimulusSet/exp_faceemovids_99.mp4: OK
+2026-12-13 02:50:15,680 [    INFO] [256/362] VideoStimulusSet/exp_faceemovids_307.mp4: OK
+2026-12-13 02:50:15,759 [    INFO] [257/362] VideoStimulusSet/exp_faceemovids_190.mp4: OK
+2026-12-13 02:50:15,841 [    INFO] [258/362] VideoStimulusSet/exp_faceemovids_262.mp4: OK
+2026-12-13 02:50:15,924 [    INFO] [259/362] VideoStimulusSet/exp_faceemovids_29.mp4: OK
+2026-12-13 02:50:16,008 [    INFO] [260/362] VideoStimulusSet/exp_faceemovids_1.mp4: OK
+2026-12-13 02:50:16,087 [    INFO] [261/362] VideoStimulusSet/exp_faceemovids_36.mp4: OK
+2026-12-13 02:50:16,169 [    INFO] [262/362] VideoStimulusSet/exp_faceemovids_15.mp4: OK
+2026-12-13 02:50:16,244 [    INFO] [263/362] VideoStimulusSet/exp_faceemovids_325.mp4: OK
+2026-12-13 02:50:16,329 [    INFO] [264/362] VideoStimulusSet/exp_faceemovids_21.mp4: OK
+2026-12-13 02:50:16,413 [    INFO] [265/362] VideoStimulusSet/exp_faceemovids_358.mp4: OK
+2026-12-13 02:50:16,493 [    INFO] [266/362] VideoStimulusSet/exp_faceemovids_168.mp4: OK
+2026-12-13 02:50:16,572 [    INFO] [267/362] VideoStimulusSet/exp_faceemovids_191.mp4: OK
+2026-12-13 02:50:16,658 [    INFO] [268/362] VideoStimulusSet/exp_faceemovids_318.mp4: OK
+2026-12-13 02:50:16,741 [    INFO] [269/362] VideoStimulusSet/exp_faceemovids_355.mp4: OK
+2026-12-13 02:50:16,822 [    INFO] [270/362] VideoStimulusSet/exp_faceemovids_68.mp4: OK
+2026-12-13 02:50:16,899 [    INFO] [271/362] VideoStimulusSet/exp_faceemovids_52.mp4: OK
+2026-12-13 02:50:16,979 [    INFO] [272/362] VideoStimulusSet/exp_faceemovids_155.mp4: OK
+2026-12-13 02:50:17,058 [    INFO] [273/362] VideoStimulusSet/exp_faceemovids_236.mp4: OK
+2026-12-13 02:50:17,137 [    INFO] [274/362] VideoStimulusSet/exp_faceemovids_125.mp4: OK
+2026-12-13 02:50:17,216 [    INFO] [275/362] VideoStimulusSet/exp_faceemovids_242.mp4: OK
+2026-12-13 02:50:17,307 [    INFO] [276/362] VideoStimulusSet/exp_faceemovids_285.mp4: OK
+2026-12-13 02:50:17,398 [    INFO] [277/362] VideoStimulusSet/exp_faceemovids_179.mp4: OK
+2026-12-13 02:50:17,477 [    INFO] [278/362] VideoStimulusSet/exp_faceemovids_101.mp4: OK
+2026-12-13 02:50:17,557 [    INFO] [279/362] VideoStimulusSet/exp_faceemovids_103.mp4: OK
+2026-12-13 02:50:17,637 [    INFO] [280/362] VideoStimulusSet/exp_faceemovids_330.mp4: OK
+2026-12-13 02:50:17,716 [    INFO] [281/362] VideoStimulusSet/exp_faceemovids_205.mp4: OK
+2026-12-13 02:50:17,798 [    INFO] [282/362] VideoStimulusSet/exp_faceemovids_192.mp4: OK
+2026-12-13 02:50:17,886 [    INFO] [283/362] VideoStimulusSet/exp_faceemovids_305.mp4: OK
+2026-12-13 02:50:17,964 [    INFO] [284/362] VideoStimulusSet/exp_faceemovids_256.mp4: OK
+2026-12-13 02:50:18,041 [    INFO] [285/362] VideoStimulusSet/exp_faceemovids_343.mp4: OK
+2026-12-13 02:50:18,123 [    INFO] [286/362] VideoStimulusSet/exp_faceemovids_65.mp4: OK
+2026-12-13 02:50:18,202 [    INFO] [287/362] VideoStimulusSet/exp_faceemovids_147.mp4: OK
+2026-12-13 02:50:18,285 [    INFO] [288/362] VideoStimulusSet/exp_faceemovids_266.mp4: OK
+2026-12-13 02:50:18,359 [    INFO] [289/362] VideoStimulusSet/exp_faceemovids_98.mp4: OK
+2026-12-13 02:50:18,441 [    INFO] [290/362] VideoStimulusSet/exp_faceemovids_203.mp4: OK
+2026-12-13 02:50:18,519 [    INFO] [291/362] VideoStimulusSet/exp_faceemovids_280.mp4: OK
+2026-12-13 02:50:18,591 [    INFO] [292/362] VideoStimulusSet/exp_faceemovids_102.mp4: OK
+2026-12-13 02:50:18,662 [    INFO] [293/362] VideoStimulusSet/exp_faceemovids_172.mp4: OK
+2026-12-13 02:50:18,742 [    INFO] [294/362] VideoStimulusSet/exp_faceemovids_290.mp4: OK
+2026-12-13 02:50:18,814 [    INFO] [295/362] VideoStimulusSet/exp_faceemovids_297.mp4: OK
+2026-12-13 02:50:18,891 [    INFO] [296/362] VideoStimulusSet/exp_faceemovids_22.mp4: OK
+2026-12-13 02:50:18,968 [    INFO] [297/362] VideoStimulusSet/exp_faceemovids_114.mp4: OK
+2026-12-13 02:50:19,044 [    INFO] [298/362] VideoStimulusSet/exp_faceemovids_146.mp4: OK
+2026-12-13 02:50:19,123 [    INFO] [299/362] VideoStimulusSet/exp_faceemovids_153.mp4: OK
+2026-12-13 02:50:19,200 [    INFO] [300/362] VideoStimulusSet/exp_faceemovids_66.mp4: OK
+2026-12-13 02:50:19,276 [    INFO] [301/362] VideoStimulusSet/exp_faceemovids_255.mp4: OK
+2026-12-13 02:50:19,353 [    INFO] [302/362] VideoStimulusSet/exp_faceemovids_82.mp4: OK
+2026-12-13 02:50:19,431 [    INFO] [303/362] VideoStimulusSet/exp_faceemovids_0.mp4: OK
+2026-12-13 02:50:19,509 [    INFO] [304/362] VideoStimulusSet/exp_faceemovids_349.mp4: OK
+2026-12-13 02:50:19,583 [    INFO] [305/362] VideoStimulusSet/exp_faceemovids_162.mp4: OK
+2026-12-13 02:50:19,660 [    INFO] [306/362] VideoStimulusSet/exp_faceemovids_75.mp4: OK
+2026-12-13 02:50:19,739 [    INFO] [307/362] VideoStimulusSet/exp_faceemovids_86.mp4: OK
+2026-12-13 02:50:19,816 [    INFO] [308/362] VideoStimulusSet/exp_faceemovids_273.mp4: OK
+2026-12-13 02:50:19,890 [    INFO] [309/362] VideoStimulusSet/exp_faceemovids_225.mp4: OK
+2026-12-13 02:50:19,976 [    INFO] [310/362] VideoStimulusSet/exp_faceemovids_170.mp4: OK
+2026-12-13 02:50:20,056 [    INFO] [311/362] VideoStimulusSet/exp_faceemovids_210.mp4: OK
+2026-12-13 02:50:20,133 [    INFO] [312/362] VideoStimulusSet/exp_faceemovids_118.mp4: OK
+2026-12-13 02:50:20,210 [    INFO] [313/362] VideoStimulusSet/exp_faceemovids_264.mp4: OK
+2026-12-13 02:50:20,287 [    INFO] [314/362] VideoStimulusSet/exp_faceemovids_27.mp4: OK
+2026-12-13 02:50:20,366 [    INFO] [315/362] VideoStimulusSet/exp_faceemovids_309.mp4: OK
+2026-12-13 02:50:20,445 [    INFO] [316/362] VideoStimulusSet/exp_faceemovids_173.mp4: OK
+2026-12-13 02:50:20,522 [    INFO] [317/362] VideoStimulusSet/exp_faceemovids_302.mp4: OK
+2026-12-13 02:50:20,598 [    INFO] [318/362] VideoStimulusSet/exp_faceemovids_111.mp4: OK
+2026-12-13 02:50:20,683 [    INFO] [319/362] VideoStimulusSet/exp_faceemovids_319.mp4: OK
+2026-12-13 02:50:20,757 [    INFO] [320/362] VideoStimulusSet/exp_faceemovids_48.mp4: OK
+2026-12-13 02:50:20,832 [    INFO] [321/362] VideoStimulusSet/exp_faceemovids_176.mp4: OK
+2026-12-13 02:50:20,920 [    INFO] [322/362] VideoStimulusSet/exp_faceemovids_14.mp4: OK
+2026-12-13 02:50:20,996 [    INFO] [323/362] VideoStimulusSet/exp_faceemovids_154.mp4: OK
+2026-12-13 02:50:21,075 [    INFO] [324/362] VideoStimulusSet/exp_faceemovids_199.mp4: OK
+2026-12-13 02:50:21,154 [    INFO] [325/362] VideoStimulusSet/exp_faceemovids_165.mp4: OK
+2026-12-13 02:50:21,235 [    INFO] [326/362] VideoStimulusSet/exp_faceemovids_327.mp4: OK
+2026-12-13 02:50:21,322 [    INFO] [327/362] VideoStimulusSet/exp_faceemovids_298.mp4: OK
+2026-12-13 02:50:21,406 [    INFO] [328/362] VideoStimulusSet/exp_faceemovids_283.mp4: OK
+2026-12-13 02:50:21,488 [    INFO] [329/362] VideoStimulusSet/exp_faceemovids_139.mp4: OK
+2026-12-13 02:50:21,568 [    INFO] [330/362] VideoStimulusSet/exp_faceemovids_286.mp4: OK
+2026-12-13 02:50:21,653 [    INFO] [331/362] VideoStimulusSet/exp_faceemovids_326.mp4: OK
+2026-12-13 02:50:21,734 [    INFO] [332/362] VideoStimulusSet/exp_faceemovids_116.mp4: OK
+2026-12-13 02:50:21,814 [    INFO] [333/362] VideoStimulusSet/exp_faceemovids_152.mp4: OK
+2026-12-13 02:50:21,895 [    INFO] [334/362] VideoStimulusSet/exp_faceemovids_51.mp4: OK
+2026-12-13 02:50:21,975 [    INFO] [335/362] VideoStimulusSet/exp_faceemovids_351.mp4: OK
+2026-12-13 02:50:22,058 [    INFO] [336/362] VideoStimulusSet/exp_faceemovids_269.mp4: OK
+2026-12-13 02:50:22,141 [    INFO] [337/362] VideoStimulusSet/exp_faceemovids_96.mp4: OK
+2026-12-13 02:50:22,226 [    INFO] [338/362] VideoStimulusSet/exp_faceemovids_97.mp4: OK
+2026-12-13 02:50:22,302 [    INFO] [339/362] VideoStimulusSet/exp_faceemovids_213.mp4: OK
+2026-12-13 02:50:22,383 [    INFO] [340/362] VideoStimulusSet/exp_faceemovids_321.mp4: OK
+2026-12-13 02:50:22,465 [    INFO] [341/362] VideoStimulusSet/exp_faceemovids_119.mp4: OK
+2026-12-13 02:50:22,542 [    INFO] [342/362] VideoStimulusSet/exp_faceemovids_332.mp4: OK
+2026-12-13 02:50:22,622 [    INFO] [343/362] VideoStimulusSet/exp_faceemovids_123.mp4: OK
+2026-12-13 02:50:22,697 [    INFO] [344/362] VideoStimulusSet/exp_faceemovids_233.mp4: OK
+2026-12-13 02:50:22,773 [    INFO] [345/362] VideoStimulusSet/exp_faceemovids_183.mp4: OK
+2026-12-13 02:50:22,852 [    INFO] [346/362] VideoStimulusSet/exp_faceemovids_157.mp4: OK
+2026-12-13 02:50:22,935 [    INFO] [347/362] VideoStimulusSet/exp_faceemovids_324.mp4: OK
+2026-12-13 02:50:23,011 [    INFO] [348/362] VideoStimulusSet/exp_faceemovids_267.mp4: OK
+2026-12-13 02:50:23,094 [    INFO] [349/362] VideoStimulusSet/exp_faceemovids_238.mp4: OK
+2026-12-13 02:50:23,175 [    INFO] [350/362] VideoStimulusSet/exp_faceemovids_207.mp4: OK
+2026-12-13 02:50:23,249 [    INFO] [351/362] VideoStimulusSet/exp_faceemovids_221.mp4: OK
+2026-12-13 02:50:23,330 [    INFO] [352/362] VideoStimulusSet/exp_faceemovids_121.mp4: OK
+2026-12-13 02:50:23,413 [    INFO] [353/362] VideoStimulusSet/exp_faceemovids_19.mp4: OK
+2026-12-13 02:50:23,488 [    INFO] [354/362] VideoStimulusSet/exp_faceemovids_253.mp4: OK
+2026-12-13 02:50:23,562 [    INFO] [355/362] VideoStimulusSet/exp_faceemovids_263.mp4: OK
+2026-12-13 02:50:23,639 [    INFO] [356/362] VideoStimulusSet/exp_faceemovids_130.mp4: OK
+2026-12-13 02:50:23,718 [    INFO] [357/362] VideoStimulusSet/exp_faceemovids_303.mp4: OK
+2026-12-13 02:50:23,796 [    INFO] [358/362] VideoStimulusSet/exp_faceemovids_306.mp4: OK
+2026-12-13 02:50:23,876 [    INFO] [359/362] VideoStimulusSet/exp_faceemovids_9.mp4: OK
+2026-12-13 02:50:23,953 [    INFO] [360/362] VideoStimulusSet/exp_faceemovids_240.mp4: OK
+2026-12-13 02:50:24,031 [    INFO] [361/362] VideoStimulusSet/exp_faceemovids_58.mp4: OK
+2026-12-13 02:50:24,110 [    INFO] [362/362] VideoStimulusSet/exp_faceemovids_281.mp4: OK
+2026-12-13 02:50:24,522 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 366
+By severity:
+  ERROR: 4
+  INFO: 362
+By validator:
+  dandi: 362
+  pynwb: 2
+  nwbinspector: 2
+By standard:
+  DANDI-LAYOUT: 362
+  N/A: 4
+2026-12-13 02:50:24,523 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.49.48Z-4090.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-13 02:50:25,382 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.50.25Z-20487.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000720/000720/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000720/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T02:50:28+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000720 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000720 --output ./derivatives bash './code/run.sh' '.' '000720' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000720/draft/dandiset.yaml?versionId=MZpUxvLPKnXVLSjrfg1efEuWsq190zqL'
+Log files location: ./logs/duct_
+Wall Clock Time: 47.360 sec
+Memory Peak Usage (RSS): 1.0 GB
+Memory Average Usage (RSS): 734.9 MB
+Virtual Memory Peak Usage (VSZ): 5.5 TB
+Virtual Memory Average Usage (VSZ): 3.1 TB
+Memory Peak Percentage: 5.50%
+Memory Average Percentage: 3.89%
+CPU Peak Usage: 426.60%
+Average CPU Usage: 113.94%
+
