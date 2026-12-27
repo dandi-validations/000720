@@ -1,0 +1,74 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.4/context.json
+about:
+- {}
+access:
+- schemaKey: AccessRequirements
+  status: dandi:EmbargoedAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 1
+  schemaKey: AssetsSummary
+citation: Peristimulus Time Histograms Derived from Electrophysiological Recordings
+  in the Inferotemporal Cortex of Macaques During RSVP Tasks (2023). (Version draft)
+  [Data set]. DANDI archive. https://doi.org/10.80507/dandi.123456/0.123456.1234
+contributor:
+- {}
+dateCreated: '2023-12-01T19:47:44.347762+00:00'
+datePublished: '2023-12-06T22:18:28.318201+00:00'
+description: 'Overview:
+
+  This dataset consists of a series of NWB files, each encapsulating a comprehensive
+  collection of peristimulus time histograms derived from electrophysiological recordings
+  in the inferotemporal cortex of individual macaques. These recordings were specifically
+  conducted during Rapid Serial Visual Presentation (RSVP) tasks.
+
+  Contents:
+
+  Subject Representation: Each NWB file in the dataset corresponds to a single subject
+  (macaque).
+
+  Data Structure: Within each file, the dataset includes a series of peristimulus
+  time histograms, which reflect the neural responses to visual stimuli.
+
+  Recording Frequency: The frequency of recordings varies, encompassing a range from
+  one to multiple recordings per day, and potentially extending to consecutive days.
+
+  Data Consolidation: All recordings from a single subject, utilizing the same stimulus
+  set, are consolidated into one NWB file.
+
+  Stimulus Sets:
+
+  The corresponding visual stimulus sets used in these recordings are linked or stored
+  in the "Stimulus_Template" section of each NWB file.'
+doi: 10.80507/dandi.123456/0.123456.1234
+ethicsApproval: []
+id: DANDI:000720/draft
+identifier: DANDI:000720
+keywords: []
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000720/versions/draft/assets/
+name: Peristimulus Time Histograms Derived from Electrophysiological Recordings in
+  the Inferotemporal Cortex of Macaques During RSVP Tasks
+protocol: []
+publishedBy:
+  endDate: '2023-12-06T22:18:28.318201+00:00'
+  id: urn:uuid:ebfb2690-a2fe-43ec-8882-35a41beb8135
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2023-12-06T22:18:28.318201+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:6ece696e-6c81-4151-bc9f-3940fcffa66b
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.4
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000720/draft
+version: draft
+wasGeneratedBy: []
